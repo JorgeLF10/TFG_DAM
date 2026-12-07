@@ -48,13 +48,21 @@ Variable	Descripción
 El `Dockerfile` construye la imagen con Maven y ejecuta el `.jar` con Java 17.
 API
 Método	Ruta	Acceso
+
 POST	`/api/auth/registro`, `/api/auth/login`	Público
+
 GET	`/api/auth/yo`	Usuario (con token)
+
 GET	`/api/mitos`, `/api/mitos/{id}`, `/api/categorias`	Público
+
 GET	`/api/ejercicios`, `/api/ejercicios/{id}`, `/api/estudios`, `/api/estudios/{id}`	Público
+
 GET, PUT, DELETE	`/api/guardados`, `/api/guardados/{mitoId}`	Usuario (con token)
+
 POST, PUT, DELETE	`/api/admin/mitos`, `/api/admin/ejercicios`	Administrador
+
 POST	`/api/admin/estudios/importar`	Administrador
+
 La búsqueda de mitos acepta los parámetros `search` y `category`. El administrador importa estudios a partir de su DOI, consultando la API pública de Crossref.
 
 Autor
