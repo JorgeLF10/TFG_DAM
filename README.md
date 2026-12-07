@@ -36,17 +36,29 @@ Pruebas
 ./mvnw test
 ```
 Producción
+
 En Render el servidor usa el perfil `prod`, que lee estas variables de entorno:
+
 Variable	Descripción
+
 `DB_URL`	URL JDBC de la base de datos
+
 `DB_USER`	Usuario de la base de datos
+
 `DB_PASSWORD`	Contraseña de la base de datos
+
 `JWT_SECRET`	Secreto con el que se firman los tokens
+
 `ADMIN_EMAIL`	Email del administrador inicial
+
 `ADMIN_PASSWORD`	Contraseña del administrador inicial
+
 `PORT`	Puerto (lo asigna Render)
+
 El `Dockerfile` construye la imagen con Maven y ejecuta el `.jar` con Java 17.
+
 API
+
 Método	Ruta	Acceso
 
 POST	`/api/auth/registro`, `/api/auth/login`	Público
